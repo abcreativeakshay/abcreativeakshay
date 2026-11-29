@@ -6,7 +6,8 @@
   <a href="https://akshay.peakso.in"><img src="https://img.shields.io/badge/Portfolio-akshay.peakso.in-f2a93b?style=for-the-badge&logo=googlechrome&logoColor=161210" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/abcreativeakshay"><img src="https://img.shields.io/badge/LinkedIn-abcreativeakshay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:abcreativeakshay@gmail.com"><img src="https://img.shields.io/badge/Email-abcreativeakshay@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=abcreativeakshay&label=Profile%20views&color=f2a93b&style=for-the-badge" 
+  <img src="https://komarev.com/ghpvc/?username=abcreativeakshay&label=Profile%20views&color=f2a93b&style=for-the-badge" alt="Profile views"/>
+</p>
 
 ## About Me
 
@@ -14,8 +15,10 @@ I'm a **B.Tech Computer Science student at MIT ADT University, Pune (2024–2028
 
 I build AI systems that run in production — not demos. My work spans **LLM-powered features** (LangChain, GPT-4o-mini, prompt engineering, AI agents), **end-to-end ML pipelines** (scikit-learn, XGBoost, feature engineering, handling class imbalance), and **deploying models behind live REST APIs**.
 
-- 🔭 Currently: building production AI systems — including **COGNIVA**, a voice-first dementia-care companion (English / Hindi / Marathi)
-- 🏆 Currently competing in **Enveda CASMI 2026** (Kaggle) — identifying molecules from MS/MS spectra
+- 🔬 **Research Intern, MIT ADT University** (May–Jun 2026) — brain MRI analysis for dementia detection using self-supervised learning, under Prof. Dr. Nilima Kulkarni
+- 💼 **ML Intern, FlyRank AI** (completed) — ML + AI Fluency tracks, both capstones approved; trend-direction model at AUC 0.747 vs 0.627 baseline
+- 🔭 Currently building **COGNIVA**, a multilingual voice-first dementia-care companion (English / Hindi / Marathi)
+- 🏆 Competing in **4 Kaggle competitions** right now — CASMI 2026, Name That LLM, Soil Grain Size, Aura EMG
 - 🌱 Focused on: LLM apps, ML pipelines, model deployment, and Edge AI
 - 📍 Based in Pune, Maharashtra, India — open to internships and new opportunities (India / Remote)
 - 💬 Ask me about: Python, LangChain, XGBoost, time-series forecasting, and getting ML into production
@@ -23,7 +26,7 @@ I build AI systems that run in production — not demos. My work spans **LLM-pow
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy,aws,postgres,firebase,supabase,fastapi,git" alt="Tech stack — Python, scikit-learn, Pandas, NumPy, AWS, PostgreSQL, Firebase, Supabase, FastAPI, Git" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,pandas,numpy,aws,postgres,firebase,supabase,fastapi,git" alt="Tech stack — Python, PyTorch, scikit-learn, Pandas, NumPy, AWS, PostgreSQL, Firebase, Supabase, FastAPI, Git" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/LangChain-161210?style=for-the-badge&logo=langchain&logoColor=f2a93b" alt="LangChain"/>
@@ -34,21 +37,35 @@ I build AI systems that run in production — not demos. My work spans **LLM-pow
   <img src="https://img.shields.io/badge/Power_BI-161210?style=for-the-badge&logo=powerbi&logoColor=f2a93b" alt="Power BI"/>
 </p>
 
-> **Core stack (same as my LinkedIn banner):** Python · LangChain · scikit-learn · Pandas · NumPy · AWS · Snowflake · PostgreSQL · Firebase · Supabase
+> **Core stack:** Python · PyTorch · LangChain · scikit-learn · Pandas · NumPy · AWS · Snowflake · PostgreSQL · Firebase · Supabase
 
 ## Highlights
 
+- **Dementia screening from brain MRI (NeuroSSL)** — Vision Transformer pretrained with MAE + DINO self-supervision on 108K MRI slices, fine-tuned on OASIS — **AUC-ROC 0.893**
 - **Credit card fraud detection** on real transaction data — **AUC 0.9999 · Precision 0.99 · Recall 0.98** — with a live REST API for real-time scoring (SMOTE + threshold tuning)
+- **Snowflake data pipeline + Cortex Agent** — Tasty Bytes ingestion → dynamic tables → semantic view → an agent answering Hamburg sales/weather questions, with a Streamlit dashboard; lab graded **6/6**
 - **Edge AI voice assistant on Raspberry Pi 5** — real-time speech-to-text → LangChain + GPT-4o-mini inference → audio output, in a continuous loop
 - **ML framework for Aadhaar centre placement** across India — pincode-level priority tiers (CRITICAL / HIGH / MEDIUM / LOW)
 - **Recommender system** with SVD / matrix factorization on Netflix ratings
 - **Time-series forecasting** with Prophet, ARIMA / SARIMA
 
+## Kaggle — current competitions
+
+| Competition | Task | Best score |
+|---|---|---|
+| [Enveda CASMI 2026](https://github.com/abcreativeakshay/casmi26) | Identify molecules from MS/MS spectra (MRR@25) | **0.503** |
+| [Name That LLM](https://github.com/abcreativeakshay/name-that-llm) | Which of 18 LLMs wrote this passage? (balanced accuracy) | **0.538** |
+| [Soil Grain Size from Photos](https://github.com/abcreativeakshay/soil-grain-size-from-photos) | Predict the 11-point grain-size curve from soil photos (log-weighted EMD, lower is better) | **18.155** |
+| [Aura: Calibration-Free EMG](https://github.com/abcreativeakshay/aura-emg) | Hand-gesture classification from EMG signals (macro F1) | **0.54970** |
+
 ## Featured Projects
 
 | Project | What it does | Stack / Result |
 |---|---|---|
+| [NeuroSSL — Dementia Screening from Brain MRI](https://github.com/abcreativeakshay/neurossl) | Self-supervised ViT (MAE + DINO) on 108K MRI slices, fine-tuned on OASIS | PyTorch · **AUC-ROC 0.893** |
+| [COGNIVA — Dementia Care Companion](https://github.com/abcreativeakshay/ab-v1) | Multilingual voice-first companion for dementia patients, caregivers and clinicians | English / Hindi / Marathi · HF + Gemini pipeline |
 | [Credit Card Fraud Detection](https://github.com/abcreativeakshay/fraud-detection-system) | Real-time fraud scoring pipeline on real transaction data | Python · XGBoost · scikit-learn · REST API — **AUC 0.9999** |
+| [Snowflake Tasty Bytes Lab](https://github.com/abcreativeakshay/snowflake-tasty-bytes-lab) | End-to-end Snowflake pipeline with Cortex Agent + Streamlit dashboard | Snowflake · Cortex · Streamlit — **graded 6/6** |
 | [Raspberry Pi 5 Voice AI](https://github.com/abcreativeakshay/raspberry_pi_5_based_chatgpt_voice_endpoint) | Edge AI voice loop: listen → think → speak, fully on-device endpoint | LangChain · GPT-4o-mini · SpeechRecognition · gTTS |
 | [UIDAI Aadhaar Centre Optimization](https://github.com/abcreativeakshay/uidai-project) | ML for public policy — where should the next Aadhaar centres go? | Pandas · ML scoring · pincode-level priority tiers |
 | [Netflix Movie Recommender](https://github.com/abcreativeakshay/Netflix-recommendation-project) | Personalized recommendations via collaborative filtering | SVD · matrix factorization · RMSE-evaluated |
