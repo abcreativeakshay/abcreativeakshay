@@ -9,6 +9,10 @@
   <img src="https://komarev.com/ghpvc/?username=abcreativeakshay&label=Profile%20views&color=f2a93b&style=for-the-badge" alt="Profile views"/>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F2A93B&background=161210&center=true&vCenter=true&width=760&lines=B.Tech+CS+%40+MIT+ADT+University%2C+Pune;LLM+Apps+%C2%B7+ML+Pipelines+%C2%B7+Model+Deployment;Research+Intern+%E2%80%94+Brain+MRI+%26+Self-Supervised+Learning;Kaggle+%E2%80%94+CASMI+%C2%B7+Name+That+LLM+%C2%B7+Soil+%C2%B7+Aura+EMG;Teach+machines+to+think." alt="Typing animation — Akshay Biradar"/>
+</p>
+
 ## About Me
 
 I'm a **B.Tech Computer Science student at MIT ADT University, Pune (2024–2028)**.
@@ -84,11 +88,20 @@ I build AI systems that run in production — not demos. My work spans **LLM-pow
 ## GitHub Stats
 
 <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abcreativeakshay&theme=darkhub&no-frame=true&column=6&margin-w=12" alt="GitHub trophies"/>
+</p>
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=abcreativeakshay&show_icons=true&bg_color=161210&title_color=f2a93b&icon_color=f2a93b&text_color=ffffff&border_color=f2a93b&hide_border=false" alt="Akshay's GitHub stats" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abcreativeakshay&layout=compact&bg_color=161210&title_color=f2a93b&text_color=ffffff&border_color=f2a93b" alt="Top languages" height="170"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=abcreativeakshay&background=161210&ring=f2a93b&fire=f2a93b&currStreakLabel=f2a93b&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=999999&border=f2a93b" alt="GitHub streak"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abcreativeakshay&bg_color=161210&color=f2a93b&line=f2a93b&point=ffffff&area=true&area_color=f2a93b&hide_border=true&title_color=f2a93b&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abcreativeakshay/abcreativeakshay/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions"/>
 </p>
 
 ---
